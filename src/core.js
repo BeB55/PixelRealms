@@ -51,7 +51,7 @@ const playerProfiles = [
   { lives: 3, score: 0, deaths: 0, bankedBills: 0, shieldCooldown: 0 },
   { lives: 3, score: 0, deaths: 0, bankedBills: 0, shieldCooldown: 0 },
 ];
-const playerNames = ["MARTINCITO", "VAGO"];
+const playerNames = ["MARTINCITO", "Oticnitram"];
 const profileStatKeys = ["lives", "score", "deaths", "bankedBills", "shieldCooldown"];
 let playersInMatch = 1;
 let activePlayerIndex = 0;

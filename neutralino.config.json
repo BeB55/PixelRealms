@@ -10,7 +10,8 @@
   "enableNativeAPI": true,
   "nativeAllowList": [
     "window.setFullScreen",
-    "window.exitFullScreen"
+    "window.exitFullScreen",
+    "app.exit"
   ],
   "tokenSecurity": "one-time",
   "logging": {
@@ -25,6 +26,7 @@
       "minWidth": 640,
       "minHeight": 360,
       "center": true,
+      "fullscreen": true,
       "resizable": true,
       "enableInspector": false
     }

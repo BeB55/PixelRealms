@@ -511,14 +511,27 @@ function returnToMainMenu() {
 }
 
 function exitGame() {
-  const nativeApp = window.Neutralino && window.Neutralino.app;
-  if (nativeApp && typeof nativeApp.exit === "function") {
-    Promise.resolve(nativeApp.exit()).catch((error) => {
-      console.error("No se pudo cerrar el juego.", error);
+
+  // Ejecutable de escritorio con NeutralinoJS
+  if (
+    isNeutralinoApp &&
+    window.Neutralino?.app &&
+    typeof window.Neutralino.app.exit === "function"
+  ) {
+    window.Neutralino.app.exit().catch((error) => {
+      console.error(
+        "No se pudo cerrar Pixel Realms:",
+        error
+      );
     });
+
     return;
   }
 
+  // Navegador web
   window.close();
-  if (!window.closed) setMenuPage("exit");
+
+  if (!window.closed) {
+    setMenuPage("exit");
+  }
 }

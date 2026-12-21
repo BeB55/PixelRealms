@@ -542,3 +542,205 @@ canvas {
     display: flex;
   }
 }
+
+/* ==========================================
+   PIXEL REALMS - MENUS PANTALLA COMPLETA
+   ========================================== */
+
+/* Fondo compartido */
+
+.main-menu.is-home {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.02) 0%,
+      rgba(0, 0, 0, 0.08) 45%,
+      rgba(0, 0, 0, 0.75) 100%
+    ),
+    url("assets/backgrounds/menu-background.png")
+      center center / 100% 100% no-repeat;
+
+  padding: 0;
+}
+
+/* Eliminar panel antiguo */
+
+.main-menu.is-home .menu-panel,
+.main-menu.is-home .menu-panel.is-wide {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+  background: transparent;
+  box-shadow: none;
+
+  overflow: visible;
+}
+
+/* Ambas pantallas */
+
+.main-menu.is-home .menu-page[data-menu-page="main"],
+.main-menu.is-home .menu-page[data-menu-page="players"] {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+
+  padding: 12px 12px 18px;
+}
+
+/* Mantener ocultas las páginas inactivas */
+
+.main-menu.is-home .menu-page[hidden] {
+  display: none;
+}
+
+/* El título ya está incluido en el fondo */
+
+.main-menu.is-home .game-title,
+.main-menu.is-home .menu-tagline {
+  display: none;
+}
+
+/* Botones */
+
+.main-menu.is-home .menu-actions {
+  width: min(250px, 75%);
+  gap: 8px;
+}
+
+.main-menu.is-home .menu-button {
+  min-height: 38px;
+
+  font: bold 13px "Courier New", monospace;
+  letter-spacing: 1px;
+
+  border: 3px solid #111529;
+  border-radius: 4px;
+
+  box-shadow:
+    0 4px 0 #080a12,
+    0 6px 12px rgba(0, 0, 0, 0.5);
+}
+
+.main-menu.is-home .menu-button:hover,
+.main-menu.is-home .menu-button:focus-visible {
+  transform: scale(1.04);
+  border-color: #63d9d0;
+}
+
+/* ==========================================
+   SELECCION DE JUGADORES
+   ========================================== */
+
+.main-menu.is-player-selection .menu-page h2 {
+  margin-bottom: 8px;
+
+  font-size: clamp(15px, 3vw, 24px);
+
+  color: #f4d35e;
+
+  text-shadow:
+    2px 2px 0 #111529,
+    -1px -1px 0 #111529;
+}
+
+.main-menu.is-player-selection .menu-subtitle {
+  margin-bottom: 12px;
+
+  color: #ffffff;
+  text-shadow: 2px 2px 3px #000;
+}
+
+/* Tarjetas de jugadores */
+
+.main-menu.is-player-selection .player-options {
+  width: min(340px, 85%);
+  gap: 10px;
+}
+
+.main-menu.is-player-selection .player-card {
+  min-height: 58px;
+
+  background: rgba(22, 28, 52, 0.94);
+
+  border: 3px solid #f1eccd;
+
+  box-shadow:
+    0 4px 0 #080a12,
+    0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+.main-menu.is-player-selection .player-card.primary {
+  background: linear-gradient(
+    180deg,
+    #fae078,
+    #dba93b
+  );
+
+  color: #111529;
+}
+
+.main-menu.is-player-selection .menu-button.secondary {
+  width: min(210px, 70%);
+  margin-top: 12px;
+}
+
+/* ==========================================
+   CREDITOS Y VERSION
+   ========================================== */
+
+.main-menu.is-home .menu-about {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+}
+
+.main-menu.is-home .title-badge {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+
+  margin: 0;
+}
+
+.main-menu.is-home .menu-footer-hint {
+  display: none;
+}
+
+/* ==========================================
+   PANTALLAS PEQUEÑAS
+   ========================================== */
+
+@media (max-height: 500px) {
+
+  .main-menu.is-home .menu-page[data-menu-page="main"],
+  .main-menu.is-home .menu-page[data-menu-page="players"] {
+    padding-bottom: 8px;
+  }
+
+  .main-menu.is-home .menu-actions {
+    gap: 5px;
+  }
+
+  .main-menu.is-home .menu-button {
+    min-height: 30px;
+    font-size: 11px;
+  }
+
+  .main-menu.is-player-selection .player-card {
+    min-height: 42px;
+  }
+
+  .main-menu.is-player-selection .menu-subtitle {
+    margin-bottom: 6px;
+  }
+}

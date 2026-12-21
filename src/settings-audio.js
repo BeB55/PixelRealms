@@ -39,7 +39,7 @@ const controlsHint = document.getElementById("controls-hint");
 const bindingButtons = document.querySelectorAll("[data-bind-action]");
 const pressedCodes = new Set();
 let bindingCaptureAction = null;
-let nativeFullscreen = false;
+let nativeFullscreen = isNeutralinoApp;
 let audioGains = null;
 let settingsStorageWarningShown = false;
 
@@ -258,12 +258,33 @@ function focusActiveMenuControl() {
 
 function syncMenuVisibility() {
   mainMenu.hidden = state !== "title" && state !== "paused";
+
+  // Menú principal y selector de jugadores a pantalla completa
+  const fullscreenMenu =
+    state === "title" &&
+    (menuPage === "main" || menuPage === "players");
+
+  mainMenu.classList.toggle("is-home", fullscreenMenu);
+  mainMenu.classList.toggle(
+    "is-player-selection",
+    state === "title" && menuPage === "players"
+  );
+
   pauseButton.hidden = state !== "playing";
-  if (aboutButton) aboutButton.hidden = !(state === "title" && menuPage === "main");
-  if (pauseSummary && state === "paused") {
-    const levelLabel = activeLevelIndex === 1 ? "NIVEL 2 · NYC" : "NIVEL 1";
-    pauseSummary.textContent = `${levelLabel} · ${player.lives} VIDAS · ${String(player.score).padStart(7, "0")} PTS`;
+
+  if (aboutButton) {
+    aboutButton.hidden = !(state === "title" && menuPage === "main");
   }
+
+  if (pauseSummary && state === "paused") {
+    const levelLabel =
+      activeLevelIndex === 1 ? "NIVEL 2 · NYC" : "NIVEL 1";
+
+    pauseSummary.textContent =
+      `${levelLabel} · ${player.lives} VIDAS · ` +
+      `${String(player.score).padStart(7, "0")} PTS`;
+  }
+
   for (const menuSection of menuPages) {
     menuSection.hidden = menuSection.dataset.menuPage !== menuPage;
   }

@@ -7,5 +7,5 @@ cosas que hacer:
 - ampliar y dificultar el mapa
 
 Mas adelante:
-- Compatibilidad en celu
+- Mejorar el APK
 - 2 Jugadores simultaneos en un mapa
