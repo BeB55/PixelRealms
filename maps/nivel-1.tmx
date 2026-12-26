@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="112" height="9" tilewidth="16" tileheight="20" infinite="0" backgroundcolor="#c77b50" nextlayerid="9" nextobjectid="73">
  <tileset firstgid="1" name="platform-texture" tilewidth="16" tileheight="20" tilecount="1" columns="1">
-  <image source="../assets/textures/platform-texture.png" width="16" height="20"/>
+  <image source="../resources/assets/textures/platform-texture.png" width="16" height="20"/>
  </tileset>
  <objectgroup id="1" name="Plataformas">
   <object id="1" name="Plataforma 1" x="0" y="160" width="180" height="20"/>

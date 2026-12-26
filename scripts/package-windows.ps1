@@ -1,4 +1,5 @@
 $ErrorActionPreference = "Stop"
+$ProgressPreference = "SilentlyContinue"
 
 $distributionDirectory = Join-Path $PSScriptRoot "..\dist\PixelRealms"
 $windowsExecutable = Join-Path $distributionDirectory "PixelRealms-win_x64.exe"

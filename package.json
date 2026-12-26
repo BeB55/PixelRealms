@@ -1,12 +1,13 @@
 {
   "name": "pixel-realms",
-  "version": "1.0.0",
+  "version": "4.2.0",
   "private": true,
   "scripts": {
     "update:neutralino": "neu update",
-    "build:resources": "node scripts/sync-resources.js",
-    "build:exe": "npm run build:resources && neu build --embed-resources && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-windows.ps1",
-    "start:desktop": "npm run build:resources && neu run"
+    "start:desktop": "neu run",
+    "build:exe": "neu build --embed-resources && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-windows.ps1",
+    "sync:android": "cd mobile-android && npx cap sync android",
+    "build:apk": "npm run sync:android && cd mobile-android\\android && gradlew.bat assembleDebug"
   },
   "devDependencies": {
     "@neutralinojs/neu": "^11.8.0"

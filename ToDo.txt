@@ -1,10 +1,5 @@
 cosas que hacer:
-- Hacer banners de los paises amplios para los 5 ultimos dias antes del estreno
-- modelos para los enemigos
-- musica para el nivel, sonidos que faltan
-- mejorar el nivel secreto
-- agregar secretos en el mapa
-- ampliar y dificultar el mapa
+- Agregar atajo secreto al nivel 2
 
 Mas adelante:
 - Mejorar el APK

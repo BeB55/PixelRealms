@@ -21,6 +21,7 @@
   "modes": {
     "window": {
       "title": "Pixel Realms",
+      "icon": "/resources/assets/icons/app-icon.png",
       "width": 800,
       "height": 450,
       "minWidth": 640,
@@ -28,12 +29,13 @@
       "center": true,
       "fullscreen": true,
       "resizable": true,
-      "enableInspector": false
+      "enableInspector": false,
+      "webviewArgs": "--autoplay-policy=no-user-gesture-required"
     }
   },
   "cli": {
     "binaryName": "PixelRealms",
-    "clientLibrary": "neutralino.js",
+    "clientLibrary": "/resources/neutralino.js",
     "resourcesPath": "/resources/",
     "extensionsPath": "/extensions/",
     "binaryVersion": "6.3.0",

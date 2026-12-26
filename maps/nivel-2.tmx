@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="114" height="9" tilewidth="16" tileheight="20" infinite="0" backgroundcolor="#101d32" nextlayerid="6" nextobjectid="54">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="180" height="9" tilewidth="16" tileheight="20" infinite="0" backgroundcolor="#101d32" nextlayerid="8" nextobjectid="110">
  <tileset firstgid="1" name="platform-texture-ny" tilewidth="16" tileheight="20" tilecount="1" columns="1">
-  <image source="../assets/textures/platform-texture-ny.png" width="16" height="20"/>
+  <image source="../resources/assets/textures/platform-texture-ny.png" width="16" height="20"/>
  </tileset>
  <tileset firstgid="2" name="platform-texture-school" tilewidth="16" tileheight="20" tilecount="1" columns="1">
-  <image source="../assets/textures/platform-texture-school.png" width="16" height="20"/>
+  <image source="../resources/assets/textures/platform-texture-school.png" width="16" height="20"/>
  </tileset>
  <objectgroup id="1" name="Plataformas">
   <object id="1" name="Avenida" x="0" y="160" width="160" height="20"/>
@@ -21,27 +21,45 @@
   <object id="12" name="Azotea 10" x="1304" y="125" width="86" height="18"/>
   <object id="13" name="Azotea 11" x="1410" y="148" width="94" height="18"/>
   <object id="14" name="Azotea 12" x="1524" y="123" width="85" height="18"/>
-  <object id="15" name="Azotea 13" x="1628" y="142" width="85" height="18"/>
-  <object id="16" name="Avenida final" x="1730" y="160" width="80" height="20"/>
+  <object id="15" name="Azotea 13" x="1628" y="142" width="94" height="18"/>
+  <object id="54" name="Azotea 14" x="1748" y="120" width="80" height="18"/>
+  <object id="55" name="Azotea 15" x="1856" y="104" width="64" height="18"/>
+  <object id="56" name="Azotea 16" x="1950" y="134" width="110" height="18"/>
+  <object id="57" name="Vereda 2" x="2086" y="156" width="102" height="24"/>
+  <object id="58" name="Azotea 17" x="2214" y="136" width="74" height="18"/>
+  <object id="59" name="Azotea 18" x="2316" y="116" width="68" height="18"/>
+  <object id="60" name="Azotea 19" x="2414" y="138" width="108" height="18"/>
+  <object id="61" name="Azotea 20" x="2552" y="120" width="72" height="18"/>
+  <object id="62" name="Azotea 21" x="2656" y="140" width="88" height="18"/>
+  <object id="16" name="Avenida final" x="2772" y="160" width="100" height="20"/>
  </objectgroup>
  <objectgroup id="2" name="Fichas del metro">
   <object id="17" name="Ficha" x="74" y="124"><point/></object>
   <object id="18" name="Ficha" x="136" y="110"><point/></object>
   <object id="19" name="Ficha" x="234" y="118"><point/></object>
-  <object id="20" name="Ficha" x="334" y="94"><point/></object>
+  <object id="20" name="Ficha" x="345" y="88"><point/></object>
   <object id="21" name="Ficha" x="447" y="108"><point/></object>
-  <object id="22" name="Ficha" x="560" y="90"><point/></object>
+  <object id="22" name="Ficha" x="561" y="90"><point/></object>
   <object id="23" name="Ficha" x="675" y="82"><point/></object>
-  <object id="24" name="Ficha" x="790" y="110"><point/></object>
+  <object id="24" name="Ficha" x="767" y="104"><point/></object>
   <object id="25" name="Ficha" x="918" y="132"><point/></object>
-  <object id="26" name="Ficha" x="1032" y="112"><point/></object>
-  <object id="27" name="Ficha" x="1148" y="92"><point/></object>
-  <object id="28" name="Ficha" x="1250" y="112"><point/></object>
-  <object id="29" name="Ficha" x="1360" y="100"><point/></object>
+  <object id="26" name="Ficha" x="1014" y="102"><point/></object>
+  <object id="27" name="Ficha" x="1134" y="92"><point/></object>
+  <object id="28" name="Ficha" x="1236" y="110"><point/></object>
+  <object id="29" name="Ficha" x="1347" y="98"><point/></object>
   <object id="30" name="Ficha" x="1465" y="82"><point/></object>
-  <object id="31" name="Ficha" x="1570" y="104"><point/></object>
-  <object id="32" name="Ficha" x="1660" y="118"><point/></object>
-  <object id="33" name="Ficha" x="1740" y="132"><point/></object>
+  <object id="31" name="Ficha" x="1562" y="90"><point/></object>
+  <object id="32" name="Ficha" x="1657" y="108"><point/></object>
+  <object id="63" name="Ficha" x="1788" y="92"><point/></object>
+  <object id="64" name="Ficha" x="1889" y="72"><point/></object>
+  <object id="65" name="Ficha" x="1981" y="102"><point/></object>
+  <object id="66" name="Ficha" x="2137" y="122"><point/></object>
+  <object id="67" name="Ficha" x="2251" y="106"><point/></object>
+  <object id="68" name="Ficha" x="2349" y="84"><point/></object>
+  <object id="69" name="Ficha" x="2493" y="104"><point/></object>
+  <object id="70" name="Ficha" x="2585" y="88"><point/></object>
+  <object id="71" name="Ficha" x="2700" y="110"><point/></object>
+  <object id="33" name="Ficha" x="2802" y="132"><point/></object>
  </objectgroup>
  <objectgroup id="3" name="Enemigos armados">
   <object id="34" name="Agente claro" x="226" y="130" width="12" height="14">
@@ -53,22 +71,66 @@
   <object id="36" name="Agente claro" x="650" y="96" width="12" height="14">
    <properties><property name="minX" type="int" value="636"/><property name="maxX" type="int" value="690"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="9"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1.3"/><property name="fireRate" type="float" value="2"/></properties>
   </object>
-  <object id="37" name="Agente oscuro" x="884" y="146" width="12" height="14">
-   <properties><property name="minX" type="int" value="866"/><property name="maxX" type="int" value="928"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="12"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.9"/><property name="fireRate" type="float" value="2.2"/></properties>
+  <object id="72" name="Agente oscuro" x="794" y="124" width="12" height="14">
+   <properties><property name="minX" type="int" value="782"/><property name="maxX" type="int" value="816"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="11"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.5"/><property name="fireRate" type="float" value="1.9"/></properties>
   </object>
-  <object id="38" name="Agente claro" x="1100" y="106" width="12" height="14">
-   <properties><property name="minX" type="int" value="1090"/><property name="maxX" type="int" value="1152"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="10"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1.5"/><property name="fireRate" type="float" value="1.9"/></properties>
+  <object id="37" name="Agente claro" x="884" y="146" width="12" height="14">
+   <properties><property name="minX" type="int" value="874"/><property name="maxX" type="int" value="930"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="12"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1.9"/><property name="fireRate" type="float" value="2.1"/></properties>
   </object>
-  <object id="39" name="Agente oscuro" x="1430" y="136" width="12" height="14">
-   <properties><property name="minX" type="int" value="1416"/><property name="maxX" type="int" value="1480"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="11"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.2"/><property name="fireRate" type="float" value="2"/></properties>
+  <object id="38" name="Agente oscuro" x="1100" y="106" width="12" height="14">
+   <properties><property name="minX" type="int" value="1090"/><property name="maxX" type="int" value="1152"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="10"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.5"/><property name="fireRate" type="float" value="1.9"/></properties>
   </object>
-  <object id="40" name="Agente claro" x="1640" y="130" width="12" height="14">
-   <properties><property name="minX" type="int" value="1634"/><property name="maxX" type="int" value="1690"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="12"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1.6"/><property name="fireRate" type="float" value="2.1"/></properties>
+  <object id="39" name="Agente claro" x="1430" y="136" width="12" height="14">
+   <properties><property name="minX" type="int" value="1416"/><property name="maxX" type="int" value="1480"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="11"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1.2"/><property name="fireRate" type="float" value="2"/></properties>
   </object>
+  <object id="40" name="Agente oscuro" x="1684" y="130" width="12" height="14">
+   <properties><property name="minX" type="int" value="1672"/><property name="maxX" type="int" value="1704"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="11"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.4"/><property name="fireRate" type="float" value="1.8"/></properties>
+  </object>
+  <object id="73" name="Agente claro" x="1776" y="108" width="12" height="14">
+   <properties><property name="minX" type="int" value="1756"/><property name="maxX" type="int" value="1806"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="13"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1.1"/><property name="fireRate" type="float" value="1.7"/></properties>
+  </object>
+  <object id="74" name="Agente oscuro" x="2016" y="122" width="12" height="14">
+   <properties><property name="minX" type="int" value="1998"/><property name="maxX" type="int" value="2042"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="14"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.3"/><property name="fireRate" type="float" value="1.65"/></properties>
+  </object>
+  <object id="75" name="Agente claro" x="2240" y="124" width="12" height="14">
+   <properties><property name="minX" type="int" value="2222"/><property name="maxX" type="int" value="2268"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="13"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="1"/><property name="fireRate" type="float" value="1.7"/></properties>
+  </object>
+  <object id="76" name="Agente oscuro" x="2442" y="126" width="12" height="14">
+   <properties><property name="minX" type="int" value="2424"/><property name="maxX" type="int" value="2468"/><property name="direction" type="int" value="1"/><property name="speed" type="int" value="14"/><property name="variant" value="black"/><property name="shootTimer" type="float" value="1.2"/><property name="fireRate" type="float" value="1.6"/></properties>
+  </object>
+  <object id="77" name="Agente claro" x="2684" y="128" width="12" height="14">
+   <properties><property name="minX" type="int" value="2664"/><property name="maxX" type="int" value="2724"/><property name="direction" type="int" value="-1"/><property name="speed" type="int" value="15"/><property name="variant" value="white"/><property name="shootTimer" type="float" value="0.9"/><property name="fireRate" type="float" value="1.55"/></properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="Vidrios rotos">
+  <object id="78" name="Vidrio" x="338" y="117" width="14" height="5"/>
+  <object id="79" name="Vidrio" x="554" y="125" width="14" height="5"/>
+  <object id="80" name="Vidrio" x="760" y="131" width="14" height="5"/>
+  <object id="81" name="Vidrio" x="1006" y="133" width="16" height="5"/>
+  <object id="82" name="Vidrio" x="1228" y="140" width="16" height="5"/>
+  <object id="83" name="Vidrio" x="1554" y="118" width="16" height="5"/>
+  <object id="84" name="Vidrio" x="1650" y="137" width="14" height="5"/>
+  <object id="85" name="Vidrio" x="1882" y="99" width="14" height="5"/>
+  <object id="86" name="Vidrio" x="1974" y="129" width="14" height="5"/>
+  <object id="87" name="Vidrio" x="2112" y="151" width="12" height="5"/>
+  <object id="88" name="Vidrio" x="2150" y="151" width="12" height="5"/>
+  <object id="89" name="Vidrio" x="2342" y="111" width="14" height="5"/>
+  <object id="90" name="Vidrio" x="2486" y="133" width="14" height="5"/>
+  <object id="91" name="Vidrio" x="2578" y="115" width="14" height="5"/>
+ </objectgroup>
+ <objectgroup id="7" name="Rejillas de vapor">
+  <object id="92" name="Vapor" x="953" y="104" width="14" height="68"><properties><property name="period" type="float" value="3.2"/><property name="phase" type="float" value="0.4"/></properties></object>
+  <object id="93" name="Vapor" x="1288" y="98" width="14" height="74"><properties><property name="period" type="float" value="3.0"/><property name="phase" type="float" value="1.4"/></properties></object>
+  <object id="94" name="Vapor" x="1611" y="100" width="14" height="72"><properties><property name="period" type="float" value="3.1"/><property name="phase" type="float" value="0.2"/></properties></object>
+  <object id="95" name="Vapor" x="1835" y="84" width="14" height="88"><properties><property name="period" type="float" value="2.9"/><property name="phase" type="float" value="1.0"/></properties></object>
+  <object id="96" name="Vapor" x="2066" y="106" width="14" height="66"><properties><property name="period" type="float" value="2.8"/><property name="phase" type="float" value="2.1"/></properties></object>
+  <object id="97" name="Vapor" x="2295" y="92" width="14" height="80"><properties><property name="period" type="float" value="2.8"/><property name="phase" type="float" value="0.7"/></properties></object>
+  <object id="98" name="Vapor" x="2530" y="90" width="14" height="82"><properties><property name="period" type="float" value="2.7"/><property name="phase" type="float" value="1.5"/></properties></object>
+  <object id="99" name="Vapor" x="2751" y="108" width="14" height="64"><properties><property name="period" type="float" value="2.8"/><property name="phase" type="float" value="0.3"/></properties></object>
  </objectgroup>
  <objectgroup id="4" name="Inicio y meta">
   <object id="41" name="Inicio del jugador" x="18" y="128"><point/></object>
-  <object id="42" name="Entrada al metro" x="1756" y="126" width="20" height="34"/>
+  <object id="42" name="Entrada al metro" x="2826" y="126" width="20" height="34"/>
  </objectgroup>
  <objectgroup id="5" name="Escuela secreta">
   <object id="43" name="Piso del aula" x="900" y="160" width="320" height="20"/>

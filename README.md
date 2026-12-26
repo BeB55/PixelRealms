@@ -13,21 +13,21 @@ Cada nivel tiene un limite de 300 segundos. Si se agota, pierdes una vida y el t
 
 ## 🎨 Textura de plataformas
 
-La textura esta en `assets/textures/platform-texture.png` y se repite para cubrir las plataformas. Puedes reemplazarla con un PNG exportado desde Luna Paint. Conserva una franja de cesped de 4 pixeles en la parte superior para que las plataformas pequenas se vean bien.
+La textura esta en `resources/assets/textures/platform-texture.png` y se repite para cubrir las plataformas. Puedes reemplazarla con un PNG exportado desde Luna Paint. Conserva una franja de cesped de 4 pixeles en la parte superior para que las plataformas pequenas se vean bien.
 
-El sprite del jugador se carga desde `assets/sprites/players/Martincito.png` y debe conservar el tamano de 12 x 16 pixeles con fondo transparente.
+El sprite del jugador se carga desde `resources/assets/sprites/players/Martincito.png` y debe conservar el tamano de 12 x 16 pixeles con fondo transparente.
 
-Los enemigos del primer nivel usan `assets/sprites/enemies/JUDIO.png`, un sprite de 12 x 14 pixeles.
+Los enemigos del primer nivel usan `resources/assets/sprites/enemies/JUDIO.png`, un sprite de 12 x 14 pixeles.
 
-Las monedas usan la textura `assets/textures/Moneda.png`.
+Las monedas usan la textura `resources/assets/textures/Moneda.png`.
 
-Al entrar en la zona secreta se usa `assets/sprites/players/Martincito ssj1.png` y se superpone el simbolo transparente de `assets/sprites/players/shalom-overlay.png` en el pecho.
+Al entrar en la zona secreta se usa `resources/assets/sprites/players/Martincito ssj1.png` y se superpone el simbolo transparente de `resources/assets/sprites/players/shalom-overlay.png` en el pecho.
 
 ## 🎵 Audio propio
 
-La musica del menu es `assets/audio/music/MAP-pixel-progression-1x.mp3`. El nivel 1 usa `assets/audio/music/Level-1-1.mp3`; esa pista se pausa al entrar en la zona secreta y continua al salir. Los efectos de `assets/audio/effects/` son: `Salto.mp3` al saltar, `coin.mp3` al recoger monedas, `F-vida.mp3` al perder una vida, `Kill.mp3` al eliminar enemigos, `Derrota.mp3` en game over y `Victoria.mp3` al completar el nivel.
+La musica del menu es `resources/assets/audio/music/MAP-pixel-progression-1x.mp3`. El nivel 1 usa `resources/assets/audio/music/Level-1.mp3` y el nivel 2 usa `resources/assets/audio/music/level-2.mp3`; esa pista se pausa al entrar en la zona secreta y continua al salir. Los efectos de `resources/assets/audio/effects/` son: `Salto.mp3` al saltar, `coin.mp3` al recoger monedas, `F-vida.mp3` al perder una vida, `Kill.mp3` al eliminar enemigos, `Escudo.mp3` al activar el escudo, `Derrota.mp3` en game over y `Victoria.mp3` al completar el nivel.
 
-Guarda las pistas de musica en `assets/audio/music/` y los efectos en `assets/audio/effects/`. Agrega los archivos a esas carpetas fuente; el empaquetado los copiara a `resources/assets/`.
+Guarda las pistas de musica en `resources/assets/audio/music/` y los efectos en `resources/assets/audio/effects/` (la carpeta `resources/` es la fuente unica del juego para Windows y Android).
 
 ## 📥 Descarga (Windows)
 
